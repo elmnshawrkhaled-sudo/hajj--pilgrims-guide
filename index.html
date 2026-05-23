@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل الحاج - المشاعر المقدسة</title>
+
+<style>
+:root{
+  --emerald:#0F3D2E;
+  --gold:#C6A75E;
+  --light:#f8f8f8;
+  --text-dark:#333;
+}
+
+body{
+  margin:0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; /* خط عربي متوفر وأنيق */
+  background:var(--light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+header{
+  background:var(--emerald);
+  color:white;
+  text-align:center;
+  padding:25px 20px;
+  font-size:26px;
+  font-weight:bold;
+  border-bottom: 4px solid var(--gold);
+}
+
+nav{
+  display:flex;
+  justify-content:center;
+  background:white;
+  flex-wrap:wrap;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav button{
+  background:none;
+  border:none;
+  padding:15px 25px;
+  font-size:16px;
+  cursor:pointer;
+  font-weight:bold;
+  color: var(--emerald);
+  border-bottom: 3px solid transparent;
+  transition: 0.3s;
+}
+
+nav button:hover, nav button.active-tab {
+  background: var(--emerald);
+  color: white;
+  border-bottom: 3px solid var(--gold);
+}
+
+.section{
+  display:none;
+  padding:25px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.active{
+  display:block;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.badge{
+  background:var(--emerald);
+  color:var(--gold);
+  padding:8px 20px;
+  border-radius:25px;
+  display:inline-block;
+  margin-bottom:20px;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+.card{
+  background:white;
+  padding:25px;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.05);
+  margin-bottom:20px;
+  border-right: 5px solid var(--gold);
+}
+
+.card h3{
+  color: var(--emerald);
+  margin-top: 0;
+  border-bottom: 1px dashed #ddd;
+  padding-bottom: 10px;
+}
+
+.card ul {
+  padding-right: 20px;
+}
+
+.card li {
+  margin-bottom: 10px;
+}
+
+.highlight {
+  color: var(--emerald);
+  font-weight: bold;
+}
+
+.map-btn{
+  background:var(--gold);
+  color:var(--emerald);
+  padding:12px 20px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  font-size: 16px;
+  display: block;
+  width: 100%;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.map-btn:hover{
+  background:var(--emerald);
+  color:var(--gold);
+}
+
+.ad-top{
+  background:#e9ecef;
+  text-align:center;
+  padding:15px;
+  max-width: 728px;
+  margin: 15px auto;
+  border: 1px dashed #ccc;
+  color: #888;
+}
+
+.sidebar-ad{
+  width:250px;
+  height:300px;
+  background:#e9ecef;
+  text-align:center;
+  line-height:300px;
+  margin:20px auto;
+  border: 1px dashed #ccc;
+  color: #888;
+}
+
+footer{
+  background:var(--emerald);
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:40px;
+  border-top: 4px solid var(--gold);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+دليل الحاج التفاعلي للمشاعر المقدسة
+</header>
+
+<div class="ad-top">
+مساحة إعلانية (بنر علوي لحملات الحج - 728x90)
+</div>
+
+<nav>
+<button class="tab-btn active-tab" onclick="showSection('mina', this)">مشعر منى</button>
+<button class="tab-btn" onclick="showSection('arafat', this)">جبل عرفات</button>
+<button class="tab-btn" onclick="showSection('muzdalifah', this)">مزدلفة</button>
+<button class="tab-btn" onclick="showSection('haram', this)">الحرم المكي</button>
+</nav>
+
+<!-- ==================== منى ==================== -->
+<div id="mina" class="section active">
+<span class="badge">منى | يوم التروية (8) وأيام التشريق (11، 12، 13)</span>
+
+<div class="card">
+<h3>الأهمية الدينية والفضل</h3>
+<p>مشعر منى هو وادي الطمأنينة، ارتبط بقصة خليل الله إبراهيم عليه السلام حين رمى إبليس. الأيام التي تقضى فيها هي "أيام التشريق" التي قال عنها النبي ﷺ: <span class="highlight">"أيام منى أيام أكل وشرب وذكر لله"</span>. وفيها قال تعالى: (وَاذْكُرُوا اللَّهَ فِي أَيَّامٍ مَعْدُودَاتٍ).</p>
+</div>
+
+<div class="card">
+<h3>ماذا تفعل هنا؟ (دليل الحاج)</h3>
+<ul>
+  <li><strong>يوم 8 ذو الحجة (يوم التروية):</strong> التوجه لمنى والمبيت بها، وصلاة (الظهر والعصر والمغرب والعشاء وفجر يوم عرفة) قصراً بدون جمع (الرباعية ركعتين).</li>
+  <li><strong>يوم 10 ذو الحجة (يوم النحر):</strong> رمي جمرة العقبة الكبرى (7 حصيات)، ذبح الهدي، والحلق أو التقصير.</li>
+  <li><strong>أيام التشريق (11، 12، 13):</strong> المبيت بمنى (واجب)، ورمي الجمرات الثلاث (الصغرى، الوسطى، الكبرى) بعد زوال الشمس (وقت الظهر)، كل جمرة بـ 7 حصيات.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>الأدعية والأذكار المسنونة</h3>
+<ul>
+  <li>الإكثار من التلبية يوم التروية: "لبيك اللهم لبيك...".</li>
+  <li>التكبير المطلق والمقيد دبر الصلوات في أيام التشريق: "الله أكبر، الله أكبر، لا إله إلا الله...".</li>
+  <li>عند رمي كل حصاة يقول: <span class="highlight">"بسم الله والله أكبر"</span>.</li>
+</ul>
+</div>
+
+<button class="map-btn" onclick="window.open('https://maps.google.com/?q=Mina+Saudi+Arabia')">
+📍 الانتقال إلى خرائط مخيمات منى
+</button>
+
+<div class="sidebar-ad">إعلان (خدمات لوجستية للحجاج - 250x300)</div>
+</div>
+
+<!-- ==================== عرفات ==================== -->
+<div id="arafat" class="section">
+<span class="badge">جبل عرفات | الركن الأعظم - يوم 9 ذو الحجة</span>
+
+<div class="card">
+<h3>الأهمية الدينية والفضل</h3>
+<p>هو ركن الحج الأعظم، قال ﷺ: <span class="highlight">"الحج عرفة"</span>. هو يوم تتنزل فيه الرحمات، ويعتق الله فيه الرقاب من النار. قال النبي ﷺ: "ما من يوم أكثر من أن يعتق الله فيه عبداً من النار من يوم عرفة، وإنه ليدنو ثم يباهي بهم الملائكة".</p>
+</div>
+
+<div class="card">
+<h3>ماذا تفعل هنا؟ (دليل الحاج)</h3>
+<ul>
+  <li><strong>الوصول:</strong> التوجه إلى عرفات بعد طلوع شمس يوم 9 ذو الحجة.</li>
+  <li><strong>الصلاة:</strong> صلاة الظهر والعصر (جمع تقديم وقصر) بأذان واحد وإقامتين.</li>
+  <li><strong>الوقوف:</strong> التفرغ التام للدعاء والذكر مستقبلاً القبلة حتى غروب الشمس.</li>
+  <li><span class="highlight">تنبيه هام:</span> يجب البقاء داخل حدود عرفات حتى يتأكد غروب الشمس، ولا يجوز الانصراف قبله.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>الأدعية والأذكار المسنونة</h3>
+<ul>
+  <li>خير الدعاء ما قاله النبي ﷺ: <span class="highlight">"لا إله إلا الله وحده لا شريك له، له الملك وله الحمد، وهو على كل شيء قدير"</span>.</li>
+  <li>الإلحاح في الدعاء للنفس والأهل والمسلمين، وطلب المغفرة والعتق من النار.</li>
+</ul>
+</div>
+
+<button class="map-btn" onclick="window.open('https://maps.google.com/?q=Mount+Arafat')">
+📍 الانتقال إلى خرائط جبل الرحمة بعرفات
+</button>
+
+<div class="sidebar-ad">إعلان (رعاة وحملات الحج - 250x300)</div>
+</div>
+
+<!-- ==================== مزدلفة ==================== -->
+<div id="muzdalifah" class="section">
+<span class="badge">مزدلفة (المشعر الحرام) | ليلة 10 ذو الحجة</span>
+
+<div class="card">
+<h3>الأهمية الدينية والفضل</h3>
+<p>محطة السكينة بعد جلال الموقف بعرفة. ذكرها الله صراحة في القرآن الكريم: <span class="highlight">(فَإِذَا أَفَضْتُم مِّنْ عَرَفَاتٍ فَاذْكُرُوا اللَّهَ عِندَ الْمَشْعَرِ الْحَرَامِ)</span>. المبيت بها واجب من واجبات الحج.</p>
+</div>
+
+<div class="card">
+<h3>ماذا تفعل هنا؟ (دليل الحاج)</h3>
+<ul>
+  <li><strong>عند الوصول:</strong> صلاة المغرب والعشاء (جمع تأخير) بمجرد الوصول (العشاء ركعتين).</li>
+  <li><strong>المبيت:</strong> النوم والراحة لتجديد النشاط ليوم النحر. يجوز للضعفاء وكبار السن الانصراف لمنى بعد منتصف الليل.</li>
+  <li><strong>الفجر:</strong> صلاة الفجر في أول وقتها، ثم الوقوف للدعاء والذكر حتى يسفر الصباح جداً (قبل شروق الشمس).</li>
+  <li><strong>جمع الحصى:</strong> يمكن جمع حصيات جمرة العقبة (7 حصيات) من هنا، أو من منى.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>الأدعية والأذكار المسنونة</h3>
+<ul>
+  <li>الإكثار من التلبية والتكبير في الطريق من عرفات إلى مزدلفة.</li>
+  <li>الدعاء والتهليل والتكبير بعد صلاة الفجر وقبل الانطلاق إلى منى.</li>
+</ul>
+</div>
+
+<button class="map-btn" onclick="window.open('https://maps.google.com/?q=Muzdalifah')">
+📍 الانتقال إلى خرائط المشعر الحرام
+</button>
+</div>
+
+<!-- ==================== الحرم ==================== -->
+<div id="haram" class="section">
+<span class="badge">الحرم المكي الشريف | طواف الإفاضة والوداع</span>
+
+<div class="card">
+<h3>الأهمية الدينية والفضل</h3>
+<p>أول بيت وضع للناس، ومضاعفة الأجر فيه عظيمة (الصلاة بمائة ألف صلاة). قال تعالى: <span class="highlight">(وَلْيَطَّوَّفُوا بِالْبَيْتِ الْعَتِيقِ)</span>. طواف الإفاضة فيه هو ركن لا يتم الحج إلا به.</p>
+</div>
+
+<div class="card">
+<h3>ماذا تفعل هنا؟ (دليل الحاج)</h3>
+<ul>
+  <li><strong>طواف الإفاضة:</strong> يتم يوم 10 ذو الحجة (أو يؤخر لأيام التشريق). وهو 7 أشواط تبدأ من الحجر الأسود.</li>
+  <li><strong>السعي بين الصفا والمروة:</strong> 7 أشواط للمتمتع، وللمفرد والقارن إذا لم يسعيا مع طواف القدوم.</li>
+  <li><strong>طواف الوداع:</strong> آخر عهد الحاج بالبيت الحرام قبل سفره لبلده، وهو واجب تسقط المطالبة به عن الحائض والنفساء.</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>الأدعية والأذكار المسنونة</h3>
+<ul>
+  <li>عند رؤية الكعبة: "اللهم زد هذا البيت تشريفاً وتعظيماً وتكريماً ومهابة".</li>
+  <li>بين الركن اليماني والحجر الأسود: <span class="highlight">"رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ"</span>.</li>
+  <li>عند الصفا والمروة: "إِنَّ الصَّفَا وَالْمَرْوَةَ مِن شَعَائِرِ اللَّهِ...".</li>
+</ul>
+</div>
+
+<button class="map-btn" onclick="window.open('https://maps.google.com/?q=Masjid+al+Haram')">
+📍 الانتقال إلى خرائط صحن المطاف
+</button>
+
+<div class="sidebar-ad">إعلان (فنادق مكة الفاخرة - 250x300)</div>
+</div>
+
+<footer>
+© 2024 دليل الحاج التفاعلي - خدمة ضيوف الرحمن
+</footer>
+
+<script>
+function showSection(id, btn){
+  // إخفاء كل الأقسام
+  var sections = document.querySelectorAll('.section');
+  sections.forEach(sec => sec.classList.remove('active'));
+  
+  // إزالة التفعيل من كل الأزرار
+  var btns = document.querySelectorAll('.tab-btn');
+  btns.forEach(b => b.classList.remove('active-tab'));
+  
+  // إظهار القسم المطلوب وتفعيل الزر الخاص به
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active-tab');
+}
+</script>
+
+</body>
+</html>
